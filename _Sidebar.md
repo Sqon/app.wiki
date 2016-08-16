@@ -1,4 +1,5 @@
 - [[Home]]
 - Examples
+  - [[Box 2]]
   - [[Composer]]
   - [[Symfony 3]]
