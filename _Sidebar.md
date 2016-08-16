@@ -1,3 +1,4 @@
 - [[Home]]
 - Examples
+  - [[Composer]]
   - [[Symfony 3]]
